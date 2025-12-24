@@ -1,0 +1,6 @@
+[submodule "Gokeral_Backend"]
+	path = Gokeral_Backend
+	url = https://github.com/corestone-innovations/Gokeral_Backend.git
+[submodule "Gokeral_Frontend"]
+	path = Gokeral_Frontend
+	url = https://github.com/corestone-innovations/Gokeral_Frontend.git
